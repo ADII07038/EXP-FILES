@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Product Grid</title>
+  <style>
+    .box {
+      box-sizing: border-box;
+      max-width: 100%;
+      margin: 0 auto 24px;
+      padding: 12px 10px 80px;
+      border: 1px solid;
+      background: #f3f3f3;
+      text-align: center;
+      font: 12px Arial, sans-serif;
+    }
+
+    .desktop { width: 708px; }
+    .tablet { width: 454px; }
+    .mobile { width: 200px; }
+
+    h2 { font-size: 16px; }
+    .grid { display: grid; gap: 10px; }
+    .desktop .grid { grid-template-columns: repeat(4, 1fr); }
+    .tablet .grid { grid-template-columns: repeat(2, 1fr); }
+
+    .card {
+      padding: 10px 4px;
+      background: white;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px #ddd;
+    }
+
+    h3 { font-size: 12px; margin: 8px 0 4px; }
+    .card p { font-size: 10px; color: #555; margin: 0 0 4px; }
+  </style>
+</head>
+<body>
+  <p>Output:</p>
+
+  <p><b>Desktop</b> — 4 cards per row</p>
+  <div class="box desktop">
+    <h2>Responsive Product Grid</h2>
+    <div class="grid">
+      <div class="card"><small>Product 1</small><h3>Product 1</h3><p>High-quality item with great features.</p><b>₹499</b></div>
+      <div class="card"><small>Product 2</small><h3>Product 2</h3><p>Durable and stylish for daily use.</p><b>₹799</b></div>
+      <div class="card"><small>Product 3</small><h3>Product 3</h3><p>Lightweight and comfortable.</p><b>₹1,299</b></div>
+      <div class="card"><small>Product 4</small><h3>Product 4</h3><p>Trendy design with premium quality.</p><b>₹999</b></div>
+    </div>
+  </div>
+
+  <p><b>Tablet (≤1024px)</b> — 2 cards per row</p>
+  <div class="box tablet">
+    <h2>Responsive Product Grid</h2>
+    <div class="grid">
+      <div class="card"><small>Product 1</small><h3>Product 1</h3><p>High-quality item with great features.</p><b>₹499</b></div>
+      <div class="card"><small>Product 2</small><h3>Product 2</h3><p>Durable and stylish for daily use.</p><b>₹799</b></div>
+      <div class="card"><small>Product 3</small><h3>Product 3</h3><p>Lightweight and comfortable.</p><b>₹1,299</b></div>
+      <div class="card"><small>Product 4</small><h3>Product 4</h3><p>Trendy design with premium quality.</p><b>₹999</b></div>
+    </div>
+  </div>
+
+  <p><b>Mobile (≤600px)</b> — 1 card per row</p>
+  <div class="box mobile">
+    <h2>Responsive Product Grid</h2>
+    <div class="grid">
+      <div class="card"><small>Product 1</small><h3>Product 1</h3><p>High-quality item with great features.</p><b>₹499</b></div>
+      <div class="card"><small>Product 2</small><h3>Product 2</h3><p>Durable and stylish for daily use.</p><b>₹799</b></div>
+      <div class="card"><small>Product 3</small><h3>Product 3</h3><p>Lightweight and comfortable.</p><b>₹1,299</b></div>
+      <div class="card"><small>Product 4</small><h3>Product 4</h3><p>Trendy design with premium quality.</p><b>₹999</b></div>
+    </div>
+  </div>
+</body>
+</html>
