@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopEase</title>
+  <style>
+    body, h2, p { margin: 0; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 20px;
+      background: #222;
+      color: white;
+    }
+
+    nav b { font-size: 22px; }
+    nav div { display: flex; gap: 16px; }
+    nav a { color: white; text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .menu {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <b>ShopEase</b>
+
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Categories</a>
+      <a href="#">Deals</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div>
+      <a href="#">Cart 🛒</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
+</body>
+</html>
